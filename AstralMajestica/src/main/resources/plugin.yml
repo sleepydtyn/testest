@@ -1,0 +1,12 @@
+name: AstralMajestica
+version: 1.0.0
+main: com.astralmajestica.AstralMajestica
+api-version: 1.21
+author: AstralMajestica Team
+description: A powerful Minecraft plugin with custom weapons and abilities
+
+commands:
+  astral:
+    description: Main command for AstralMajestica
+    usage: /astral <gui|ability>
+    permission: astral.use
