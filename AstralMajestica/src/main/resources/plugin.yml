@@ -1,0 +1,27 @@
+name: AstralMajestica
+version: 1.1.0
+main: com.astralmajestica.AstralMajestica
+api-version: 1.21
+author: AstralMajestica Team
+description: A powerful Minecraft plugin with custom weapons and abilities
+load: POSTWORLD
+depend: []
+softdepend: []
+
+commands:
+  astral:
+    description: Main command for AstralMajestica
+    usage: /astral <gui|ability|reload|debug>
+    permission: astral.use
+    aliases: [am, astralweapon]
+
+permissions:
+  astral.use:
+    description: Allow using AstralMajestica commands
+    default: true
+  astral.admin:
+    description: Allow administrative commands
+    default: op
+  astral.debug:
+    description: Allow debug commands
+    default: op
